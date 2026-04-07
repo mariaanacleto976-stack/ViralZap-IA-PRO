@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViralZap IA PRO</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0a0a0a;
+  color: #fff;
+}
+header {
+  background: linear-gradient(90deg, #00ff88, #00ccff);
+  padding: 18px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #000;
+}
+.container {
+  padding: 15px;
+}
+.card {
+  background: #141414;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,255,136,0.2);
+}
+h3 {
+  margin-top: 0;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #00ff88, #00ccff);
+  color: #000;
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 14px;
+}
+button:hover {
+  opacity: 0.9;
+}
+textarea {
+  width: 100%;
+  height: 110px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  background: #222;
+  color: #fff;
+}
+.copy {
+  background: #222;
+  color: #00ff88;
+}
+.footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+  color: #777;
+}
+</style>
+</head>
+<body><header>🚀 ViralZap IA PRO</header><div class="container"><div class="card">
+<h3>🎬 Roteiro Viral</h3>
+<p id="roteiro">Clique para gerar um roteiro...</p>
+<button onclick="gerarRoteiro()">Gerar Roteiro</button>
+<button class="copy" onclick="copiarTexto('roteiro')">Copiar</button>
+</div><div class="card">
+<h3>🤖 Prompt CapCut</h3>
+<textarea id="prompt">Clique no botão para gerar...</textarea>
+<button onclick="gerarPrompt()">Gerar Prompt</button>
+<button class="copy" onclick="copiarTextarea()">Copiar</button>
+</div><div class="card">
+<h3>#️⃣ Hashtags Virais</h3>
+<p id="hashtags">#viral #foryou</p>
+<button onclick="gerarHashtags()">Gerar Hashtags</button>
+<button class="copy" onclick="copiarTexto('hashtags')">Copiar</button>
+</div></div><div class="footer">© 2026 ViralZap IA PRO</div><script>
+function gerarRoteiro() {
+  const roteiros = [
+    "🍎 A maçã descobriu uma traição e planeja vingança na favela...",
+    "🍌 A banana está sendo perseguida pela polícia após um segredo...",
+    "🍉 Guerra entre frutas começa após revelação chocante...",
+    "🍇 Um romance proibido entre frutas vira escândalo...",
+    "🍍 Traição, vingança e reviravolta na história mais viral do momento..."
+  ];
+  document.getElementById('roteiro').innerText = roteiros[Math.floor(Math.random()*roteiros.length)];
+}
+
+function gerarPrompt() {
+  const prompts = [
+    "Crie um vídeo estilo novela com frutas humanas, drama intenso e fala em português.",
+    "Cena de traição com emoção forte, estilo cinematográfico e ambiente favela.",
+    "Vídeo viral curto com suspense, reviravolta e personagens frutas.",
+    "Cena dramática com música triste e revelação impactante.",
+    "História envolvente com conflito e final surpreendente."
+  ];
+  document.getElementById('prompt').value = prompts[Math.floor(Math.random()*prompts.length)];
+}
+
+function gerarHashtags() {
+  const tags = [
+    "#viral #fyp #explore #trend #foryou",
+    "#novela #drama #viralizou #bombando #views",
+    "#capcut #video #reels #trendando #famoso",
+    "#historia #emocao #plotwist #viral",
+    "#dinheiro #rendaextra #viralvideo #grow"
+  ];
+  document.getElementById('hashtags').innerText = tags[Math.floor(Math.random()*tags.length)];
+}
+
+function copiarTexto(id) {
+  const texto = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(texto);
+  alert('Copiado!');
+}
+
+function copiarTextarea() {
+  const texto = document.getElementById('prompt').value;
+  navigator.clipboard.writeText(texto);
+  alert('Copiado!');
+}
+</script></body>
+</html>
